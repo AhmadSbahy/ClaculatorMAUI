@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <_PostProcessingItem Include="Claculator.app/Contents/MacOS/Claculator">
+      <IsAppExtension>false</IsAppExtension>
+      <BCSymbolMapName>Claculator.bcsymbolmap</BCSymbolMapName>
+      <NoDSymUtil>true</NoDSymUtil>
+      <dSYMSourcePathExists>false</dSYMSourcePathExists>
+      <NoSymbolStrip>true</NoSymbolStrip>
+      <dSYMInfoPlistRelativePath>Claculator.app.dSYM\Contents\Info.plist</dSYMInfoPlistRelativePath>
+      <SymbolFile>/Users/ahmadsabahimoghadam/Desktop/PCProject/49_MAUI_Darvishzadeh/Claculator/obj/Debug/net9.0-maccatalyst/maccatalyst-arm64/mtouch-symbols.list</SymbolFile>
+      <DSymName>Claculator.app.dSYM</DSymName>
+      <SourceProjectPath>/Users/ahmadsabahimoghadam/Desktop/PCProject/49_MAUI_Darvishzadeh/Claculator</SourceProjectPath>
+      <IsXPCService></IsXPCService>
+    </_PostProcessingItem>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,53 @@
+is_global = true
+build_property.PropertyChangedAnalyzerConfiguration = 
+build_property.TargetFramework = net6.0-ios
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Claculator
+build_property.ProjectDir = C:\Users\Reza Darvishzadeh\Desktop\Course-MAUI\pre_final\Claculator\Claculator\
+
+[C:/Users/Reza Darvishzadeh/Desktop/Course-MAUI/pre_final/Claculator/Claculator/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Claculator.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/Users/Reza Darvishzadeh/Desktop/Course-MAUI/pre_final/Claculator/Claculator/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Claculator.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/Users/Reza Darvishzadeh/Desktop/Course-MAUI/pre_final/Claculator/Claculator/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Claculator.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[C:/Users/Reza Darvishzadeh/Desktop/Course-MAUI/pre_final/Claculator/Claculator/MVVM/Views/CalculatorView.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Claculator.MVVM.Views.CalculatorView.xaml
+build_metadata.AdditionalFiles.TargetPath = MVVM\Views\CalculatorView.xaml
+build_metadata.AdditionalFiles.RelativePath = MVVM\Views\CalculatorView.xaml
+
+[C:/Users/Reza Darvishzadeh/Desktop/Course-MAUI/pre_final/Claculator/Claculator/Resources/Styles/CalcResource.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Claculator.Resources.Styles.CalcResource.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\CalcResource.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\CalcResource.xaml
+
+[C:/Users/Reza Darvishzadeh/Desktop/Course-MAUI/pre_final/Claculator/Claculator/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Claculator.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/Users/Reza Darvishzadeh/Desktop/Course-MAUI/pre_final/Claculator/Claculator/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Claculator.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml

@@ -1,0 +1,62 @@
+is_global = true
+build_property.PropertyChangedAnalyzerConfiguration = 
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net9.0-maccatalyst
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Claculator
+build_property.ProjectDir = /Users/ahmadsabahimoghadam/Desktop/PCProject/49_MAUI_Darvishzadeh/Claculator/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[/Users/ahmadsabahimoghadam/Desktop/PCProject/49_MAUI_Darvishzadeh/Claculator/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Claculator.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[/Users/ahmadsabahimoghadam/Desktop/PCProject/49_MAUI_Darvishzadeh/Claculator/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Claculator.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[/Users/ahmadsabahimoghadam/Desktop/PCProject/49_MAUI_Darvishzadeh/Claculator/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Claculator.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[/Users/ahmadsabahimoghadam/Desktop/PCProject/49_MAUI_Darvishzadeh/Claculator/MVVM/Views/CalculatorView.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Claculator.MVVM.Views.CalculatorView.xaml
+build_metadata.AdditionalFiles.TargetPath = MVVM/Views/CalculatorView.xaml
+build_metadata.AdditionalFiles.RelativePath = MVVM/Views/CalculatorView.xaml
+
+[/Users/ahmadsabahimoghadam/Desktop/PCProject/49_MAUI_Darvishzadeh/Claculator/Resources/Styles/CalcResource.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Claculator.Resources.Styles.CalcResource.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources/Styles/CalcResource.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources/Styles/CalcResource.xaml
+
+[/Users/ahmadsabahimoghadam/Desktop/PCProject/49_MAUI_Darvishzadeh/Claculator/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Claculator.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources/Styles/Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources/Styles/Colors.xaml
+
+[/Users/ahmadsabahimoghadam/Desktop/PCProject/49_MAUI_Darvishzadeh/Claculator/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Claculator.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources/Styles/Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources/Styles/Styles.xaml
